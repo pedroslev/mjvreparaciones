@@ -9,5 +9,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mjvreparaciones.vercel.app"
+        }
+      ],
+      "destination": "https://mjvreparaciones.com.ar/$1",
+      "permanent": true
+    }
   ]
 }
