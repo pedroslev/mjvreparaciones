@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Tarjeta MJV · Modelo 3 Blanca</title>
+<link rel="stylesheet" href="tarjeta.css">
+<style>
+.frente { background: #fff; display: flex; flex-direction: column; justify-content: space-between; }
+.frente::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6mm; background: #FFCC00; }
+.frente .arriba { display: flex; align-items: center; gap: 3.5mm; }
+.frente img { height: 15mm; }
+.frente .nombre { font-size: 24pt; color: #0B3D91; }
+.frente .sub { font-size: 9pt; color: #0B3D91; }
+.frente .abajo { display: flex; justify-content: space-between; align-items: flex-end; }
+.frente .wa { color: #23272E; font-size: 13pt; }
+.dorso { background: #0B3D91; color: #fff; display: flex; align-items: center; justify-content: center; gap: 6mm; }
+.dorso .qr { width: 22mm; height: 22mm; }
+.dorso .titulo { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 14pt; line-height: 1.05; text-transform: uppercase; }
+.dorso .titulo span { color: #FFCC00; }
+.dorso .chico { margin-top: 2mm; opacity: .9; }
+</style></head><body>
+<section class="cara frente">
+  <div class="arriba">
+    <img src="insignia.webp" alt="">
+    <div><div class="nombre">MJV</div><div class="sub">Reparaciones Integrales</div></div>
+  </div>
+  <div class="abajo">
+    <p class="chico">Electricidad · Plomería<br>Arreglos del hogar</p>
+    <div style="text-align:right"><div class="wa">11 5495-9942</div><p class="chico">mjvreparaciones.com.ar</p></div>
+  </div>
+</section>
+<section class="cara dorso">
+  <img class="qr" src="qr-whatsapp-blanco.svg" alt="QR a WhatsApp">
+  <div>
+    <div class="titulo">Escaneá y<br><span>escribinos</span><br>por WhatsApp</div>
+    <p class="chico">Presupuesto por escrito<br>30 días de garantía</p>
+  </div>
+</section>
+</body></html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Tarjeta MJV · Modelo 1B Dos QR</title>
+<link rel="stylesheet" href="tarjeta.css">
+<style>
+.frente { background: #0B3D91; color: #fff; display: flex; align-items: center; gap: 5mm; }
+.frente img { height: 30mm; }
+.frente .nombre { font-size: 34pt; }
+.frente .sub { font-size: 10.5pt; color: #FFCC00; margin-top: 1.2mm; }
+.frente .oficios { font-size: 7.5pt; margin-top: 3mm; opacity: .9; }
+.dorso { background: #fff; display: grid; grid-template-columns: 1fr auto; gap: 4mm; align-items: center; }
+.dorso::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6mm; background: #FFCC00; }
+.dorso .wa { color: #0B3D91; }
+.dorso .etiqueta { font-size: 6.5pt; text-transform: uppercase; letter-spacing: .08em; color: #5a6270; }
+.dorso .chico + .chico { margin-top: 1.6mm; }
+.dorso .qr-caja { text-align: center; font-size: 6pt; }
+.qrs { display: flex; gap: 3mm; }
+.qrs .qr { width: 15mm; height: 15mm; margin: 0 auto; }
+.qrs div { text-align: center; font-size: 5.8pt; line-height: 1.2; width: 17mm; }
+.qrs b { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 7.5pt; color: #0B3D91; text-transform: uppercase; margin-top: 1mm; }
+</style></head><body>
+<section class="cara frente">
+  <img src="insignia-metal.webp" alt="">
+  <div>
+    <div class="nombre">MJV</div>
+    <div class="sub">Reparaciones Integrales</div>
+    <div class="oficios">Electricidad · Plomería · Arreglos del hogar</div>
+  </div>
+</section>
+<section class="cara dorso">
+  <div>
+    <div class="etiqueta">WhatsApp</div>
+    <div class="wa">11 5495-9942</div>
+    <p class="chico" style="margin-top:2.5mm">mjvreparaciones.com.ar</p>
+    <p class="chico">CABA y zona norte<br>Lun a vie 7 a 18 · Sáb 7 a 13</p>
+  </div>
+  <div class="qrs">
+    <div><img class="qr" src="qr-whatsapp.svg" alt="QR a WhatsApp"><b>Escribinos</b></div>
+    <div><img class="qr" src="qr-resena.svg" alt="QR para dejar una reseña"><b>Dejanos tu reseña</b></div>
+  </div>
+</section>
+</body></html>

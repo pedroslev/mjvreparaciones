@@ -1,0 +1,25 @@
+/* Tarjeta 9 x 5 cm + 3 mm de sangrado por lado = 96 x 56 mm.
+   El texto queda a 7 mm del borde del archivo (4 mm adentro del corte). */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap');
+
+@page { size: 96mm 56mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: 'Barlow', sans-serif; color: #23272E; }
+
+.cara { width: 96mm; height: 56mm; position: relative; overflow: hidden; padding: 7mm; break-after: page; }
+.cara:last-child { break-after: auto; }
+.vertical .cara { width: 56mm; height: 96mm; }
+
+.nombre { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; line-height: .9; text-transform: uppercase; }
+.sub { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.chico { font-size: 7pt; line-height: 1.35; }
+.wa { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 15pt; line-height: 1; }
+.qr { width: 17mm; height: 17mm; display: block; }
+
+/* Solo en pantalla: las dos caras lado a lado y la línea de corte punteada. */
+@media screen {
+  body { background: #e9e7e2; padding: 24px; display: flex; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+  .cara { box-shadow: 0 6px 24px rgba(0,0,0,.18); zoom: 1.6; }
+  .cara::after { content: ''; position: absolute; inset: 3mm; border: .2mm dashed rgba(255,0,140,.7); pointer-events: none; }
+}

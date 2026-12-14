@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Tarjeta MJV · Modelo 1 Esmalte</title>
+<link rel="stylesheet" href="tarjeta.css">
+<style>
+.frente { background: #0B3D91; color: #fff; display: flex; align-items: center; gap: 5mm; }
+.frente img { height: 30mm; }
+.frente .nombre { font-size: 34pt; }
+.frente .sub { font-size: 10.5pt; color: #FFCC00; margin-top: 1.2mm; }
+.frente .oficios { font-size: 7.5pt; margin-top: 3mm; opacity: .9; }
+.dorso { background: #fff; display: grid; grid-template-columns: 1fr auto; gap: 4mm; align-items: center; }
+.dorso::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6mm; background: #FFCC00; }
+.dorso .wa { color: #0B3D91; }
+.dorso .etiqueta { font-size: 6.5pt; text-transform: uppercase; letter-spacing: .08em; color: #5a6270; }
+.dorso .chico + .chico { margin-top: 1.6mm; }
+.dorso .qr-caja { text-align: center; font-size: 6pt; }
+</style></head><body>
+<section class="cara frente">
+  <img src="insignia-metal.webp" alt="">
+  <div>
+    <div class="nombre">MJV</div>
+    <div class="sub">Reparaciones Integrales</div>
+    <div class="oficios">Electricidad · Plomería · Arreglos del hogar</div>
+  </div>
+</section>
+<section class="cara dorso">
+  <div>
+    <div class="etiqueta">WhatsApp</div>
+    <div class="wa">11 5495-9942</div>
+    <p class="chico" style="margin-top:2.5mm">mjvreparaciones.com.ar</p>
+    <p class="chico">CABA y zona norte<br>Lun a vie 7 a 18 · Sáb 7 a 13</p>
+  </div>
+  <div class="qr-caja"><img class="qr" src="qr-whatsapp.svg" alt="QR a WhatsApp"><div style="margin-top:1mm">Escaneá y escribinos</div></div>
+</section>
+</body></html>

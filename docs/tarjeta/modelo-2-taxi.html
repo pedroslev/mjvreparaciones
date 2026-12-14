@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Tarjeta MJV · Modelo 2 Taxi</title>
+<link rel="stylesheet" href="tarjeta.css">
+<style>
+.frente { background: #FFCC00; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.frente img { height: 17mm; }
+.frente .nombre { font-size: 26pt; margin-top: 2mm; }
+.frente .sub { font-size: 10pt; margin-top: .8mm; }
+.dorso { background: #23272E; color: #fff; display: grid; grid-template-columns: auto 1fr; gap: 5mm; align-items: center; }
+.dorso .wa { color: #FFCC00; font-size: 17pt; }
+.dorso ul { list-style: none; margin-top: 2.5mm; }
+.dorso li::before { content: '— '; color: #FFCC00; }
+.dorso .pie { margin-top: 2.5mm; opacity: .85; }
+</style></head><body>
+<section class="cara frente">
+  <img src="insignia.webp" alt="">
+  <div class="nombre">MJV Reparaciones Integrales</div>
+  <div class="sub">Electricista y plomero a domicilio</div>
+</section>
+<section class="cara dorso">
+  <img class="qr" src="qr-whatsapp-blanco.svg" alt="QR a WhatsApp" style="width:20mm;height:20mm">
+  <div>
+    <div class="wa">WhatsApp 11 5495-9942</div>
+    <ul class="chico">
+      <li>Electricidad y plomería</li>
+      <li>Colgar, armar e instalar</li>
+      <li>Techos y humedad</li>
+    </ul>
+    <p class="chico pie">mjvreparaciones.com.ar · CABA y zona norte</p>
+  </div>
+</section>
+</body></html>
